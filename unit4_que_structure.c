@@ -24,10 +24,10 @@ int main()
     return 0;
 }
 
-Output:
-Enter Roll Number: 10
-Enter Name: Rahul
+//Output:
+//Enter Roll Number: 10
+//Enter Name: Rahul
 
-Student Details
-Roll Number: 10
+//Student Details
+//Roll Number: 10
 Name: Rahul
